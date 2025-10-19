@@ -1,0 +1,1384 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ecommerce Elektronik</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <!-- NAVBAR -->
+    <nav role="navigation" aria-label="Main Navigation" id="nav">
+    <div id="navbar">
+        <!-- LOGO -->
+        <div id="navbar-logo">
+        <img src="image/logo.png" alt="Voltify ecommerce logo" />
+        </div>
+
+        <!-- BURGER MENU -->
+        <button id="menu-bar" aria-label="Open menu" aria-controls="menu-page" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+        </button>
+
+        <!-- LINKS + ICONS -->
+        <div id="navbar-links">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html">About</a></li>
+            <li><a href="#product-category-container">Categories</a></li>
+            <li><a href="#footer">Contact</a></li>
+        </ul>
+
+        <div id="navbar-tools">
+            <!-- CART -->
+            <a href="#" class="cart-link" aria-label="Cart">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor"
+                class="bi bi-bag" viewBox="0 0 16 16" aria-hidden="true">
+                <path
+                d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1m3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1z"/>
+            </svg>
+            <span class="badge" aria-live="polite">0</span>
+            </a>
+
+            <!-- WISHLIST -->
+            <a href="#" class="wishlist-link" aria-label="Wishlist">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                width="20" height="20" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path
+                d="M12 6C10.2 3.9 7.2 3.25 4.94 5.17 2.68 7.1 2.36 10.31 4.14 12.58 5.61 14.46 10.06 18.45 11.52 19.73 11.69 19.88 11.77 19.95 11.87 19.98 11.95 20.01 12.04 20.01 12.12 19.98 12.22 19.95 12.3 19.88 12.46 19.73 13.92 18.45 18.37 14.46 19.85 12.58 21.62 10.31 21.34 7.08 19.05 5.17 16.76 3.28 13.8 3.9 12 6Z"/>
+            </svg>
+            <span class="badge" aria-live="polite">0</span>
+            </a>
+        </div>
+        </div>
+    </div>
+
+    <!-- MOBILE MENU PAGE -->
+    <div id="menu-page" aria-hidden="true">
+        <div id="menu-page-wrapper">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html">About</a></li>
+            <li><a href="#product-category-container">Categories</a></li>
+            <li><a href="#footer">Contact</a></li>
+            <li id="menu-tools" class="collection-tools">
+            <a href="#" class="cart-link" aria-label="Cart">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor"
+                class="bi bi-bag" viewBox="0 0 16 16" aria-hidden="true">
+                <path
+                    d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1m3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1z"/>
+                </svg>
+                <span class="badge" aria-live="polite">0</span>
+            </a>
+            <a href="#" class="wishlist-link" aria-label="Wishlist">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                width="20" height="20" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path
+                    d="M12 6C10.2 3.9 7.2 3.25 4.94 5.17 2.68 7.1 2.36 10.31 4.14 12.58 5.61 14.46 10.06 18.45 11.52 19.73 11.69 19.88 11.77 19.95 11.87 19.98 11.95 20.01 12.04 20.01 12.12 19.98 12.22 19.95 12.3 19.88 12.46 19.73 13.92 18.45 18.37 14.46 19.85 12.58 21.62 10.31 21.34 7.08 19.05 5.17 16.76 3.28 13.8 3.9 12 6Z"/>
+                </svg>
+                <span class="badge" aria-live="polite">0</span>
+            </a>
+            </li>
+        </ul>
+        <button class="blue-button" type="button">Shop Now</button>
+        </div>
+    </div>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <main id="product-page-body">
+        <!-- HERO SECTION -->
+        <section id="product-top-container" aria-labelledby="hero-heading">
+        <div id="product-top-wrapper">
+            <div id="product-top-text-section">
+            <h1 id="hero-heading">Latest Trending</h1>
+            <h2>Wireless Headphones</h2>
+            <p>
+            Enjoy your favorite tunes like never before with <br> our sleek, wireless headphones — lightweight, powerful, <br> and designed for everyday adventures.
+            </p>
+            <a href="#headphones" class="blue-button" role="button" aria-label="Shop Now" style="text-align: center;">
+                Shop Now
+            </a>
+            </div>
+            <div id="product-top-image-section" aria-hidden="true">
+            <img src="image/hero.png" alt="Wireless headphones hero image" />
+            </div>
+        </div>
+        </section>
+
+        <!-- PRODUCT CATEGORIES -->
+        <section id="product-category-container" aria-label="Product categories">
+        <div id="product-category-text">
+            <span class="blue-line" aria-hidden="true"></span>
+            <span class="section-category-text">Categories</span>
+        </div>
+        <div id="product-category-wrapper">
+            <div class="product-category">
+            <div class="product-category-image-section">
+                <img src="image/categories/All.png" alt="All categories" />
+            </div>
+            <div class="product-category-desc-section">
+                <span class="product-category-type">All</span>
+                <span class="product-category-number">60 items</span>
+            </div>
+            </div>
+
+            <div class="product-category">
+            <div class="product-category-image-section">
+                <img src="image/categories/Headphones.png" alt="Headphones category" />
+            </div>
+            <div class="product-category-desc-section">
+                <span class="product-category-type">Headphones</span>
+                <span class="product-category-number">12 items</span>
+            </div>
+            </div>
+
+            <div class="product-category">
+            <div class="product-category-image-section">
+                <img src="image/categories/Mobile.png" alt="Mobile category" />
+            </div>
+            <div class="product-category-desc-section">
+                <span class="product-category-type">Mobile</span>
+                <span class="product-category-number">12 items</span>
+            </div>
+            </div>
+
+            <div class="product-category">
+            <div class="product-category-image-section">
+                <img src="image/categories/Tablet.png" alt="Tablet category" />
+            </div>
+            <div class="product-category-desc-section">
+                <span class="product-category-type">Tablet</span>
+                <span class="product-category-number">12 items</span>
+            </div>
+            </div>
+
+            <div class="product-category">
+            <div class="product-category-image-section">
+                <img src="image/categories/Smartwatch.png" alt="Smartwatch category" />
+            </div>
+            <div class="product-category-desc-section">
+                <span class="product-category-type">Smartwatch</span>
+                <span class="product-category-number">12 items</span>
+            </div>
+            </div>
+
+            <div class="product-category">
+            <div class="product-category-image-section">
+                <img src="image/categories/Laptop.png" alt="Laptop category" />
+            </div>
+            <div class="product-category-desc-section">
+                <span class="product-category-type">Laptop</span>
+                <span class="product-category-number">12 items</span>
+            </div>
+            </div>
+        </div>
+        </section>
+
+        <!-- PRODUCT SECTION -->
+        <section class="product-section" id="product-section-all" aria-label="All Electronics">
+        <div class="product-section-top-container">
+            <div class="section-category-container">
+            <div class="section-category-type">
+                <span class="blue-line" aria-hidden="true"></span>
+                <span class="section-category-text">All Electronics</span>
+            </div>
+            <h1>Explore Best Sellers</h1>
+            </div>
+            <div class="slideshow-buttons-container" data-slideshow="all">
+            <button class="slideshow-button prev-button" type="button" aria-label="Previous slide">
+                <svg viewBox="0 0 24 24" width="30" height="30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M15 6L9 12L15 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+            </button>
+            <button class="slideshow-button next-button" type="button" aria-label="Next slide">
+                <svg viewBox="0 0 24 24" width="30" height="30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M9 6L15 12L9 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+            </button>
+            </div>
+        </div>
+
+        <div class="product-cards-container">
+            <ul>
+                <!-- 1 -->
+                <li class="product-card">
+                    <div class="product-image-container">
+                    <img src="image/product-cards/01.png" alt="Black Headphones" />
+                    <button class="heart-button" aria-label="Add to wishlist">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M12 6.00019C10.2006 3.90317 7.19377 3.2551 4.93923 5.17534C2.68468 7.09558 2.36727 10.3061 4.13778 12.5772C5.60984 14.4654 10.0648 18.4479 11.5249 19.7369C13.9229 18.4479 18.3778 14.4654 19.8499 12.5772C21.6204 10.3061 21.3417 7.07538 19.0484 5.17534C16.7551 3.2753 13.7994 3.90317 12 6.00019Z"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                    </button>
+                    </div>
+                    <div class="product-text-container">
+                    <h2>Black Headphones</h2>
+                    <p class="price">$150.79</p>
+                    <button class="blue-button">Add to Cart</button>
+                    </div>
+                </li>
+
+                <!-- 2 -->
+                <li class="product-card">
+                    <div class="product-image-container">
+                    <img src="image/product-cards/02.png" alt="Orange iPhone 17" />
+                    <button class="heart-button" aria-label="Add to wishlist">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M12 6.00019C10.2006 3.90317 7.19377 3.2551 4.93923 5.17534C2.68468 7.09558 2.36727 10.3061 4.13778 12.5772C5.60984 14.4654 10.0648 18.4479 11.5249 19.7369C13.9229 18.4479 18.3778 14.4654 19.8499 12.5772C21.6204 10.3061 21.3417 7.07538 19.0484 5.17534C16.7551 3.2753 13.7994 3.90317 12 6.00019Z"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                    </button>
+                    </div>
+                    <div class="product-text-container">
+                    <h2>Orange iPhone 17</h2>
+                    <p class="price">$6000.99</p>
+                    <button class="blue-button">Add to Cart</button>
+                    </div>
+                </li>
+
+                <!-- 3 -->
+                <li class="product-card">
+                    <div class="product-image-container">
+                    <img src="image/product-cards/03.png" alt="Navy Tablets" />
+                    <button class="heart-button" aria-label="Add to wishlist">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M12 6.00019C10.2006 3.90317 7.19377 3.2551 4.93923 5.17534C2.68468 7.09558 2.36727 10.3061 4.13778 12.5772C5.60984 14.4654 10.0648 18.4479 11.5249 19.7369C13.9229 18.4479 18.3778 14.4654 19.8499 12.5772C21.6204 10.3061 21.3417 7.07538 19.0484 5.17534C16.7551 3.2753 13.7994 3.90317 12 6.00019Z"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                    </button>
+                    </div>
+                    <div class="product-text-container">
+                    <h2>Navy Tablets</h2>
+                    <p class="price">$700.99</p>
+                    <button class="blue-button">Add to Cart</button>
+                    </div>
+                </li>
+
+                <!-- 4 -->
+                <li class="product-card">
+                    <div class="product-image-container">
+                    <img src="image/product-cards/04.png" alt="MacBook Pro" />
+                    <button class="heart-button" aria-label="Add to wishlist">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M12 6.00019C10.2006 3.90317 7.19377 3.2551 4.93923 5.17534C2.68468 7.09558 2.36727 10.3061 4.13778 12.5772C5.60984 14.4654 10.0648 18.4479 11.5249 19.7369C13.9229 18.4479 18.3778 14.4654 19.8499 12.5772C21.6204 10.3061 21.3417 7.07538 19.0484 5.17534C16.7551 3.2753 13.7994 3.90317 12 6.00019Z"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                    </button>
+                    </div>
+                    <div class="product-text-container">
+                    <h2>MacBook Pro</h2>
+                    <p class="price">$7000.50</p>
+                    <button class="blue-button">Add to Cart</button>
+                    </div>
+                </li>
+
+                <!-- 5 -->
+                <li class="product-card">
+                    <div class="product-image-container">
+                    <img src="image/product-cards/05.png" alt="Gold Samsung" />
+                    <button class="heart-button" aria-label="Add to wishlist">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M12 6.00019C10.2006 3.90317 7.19377 3.2551 4.93923 5.17534C2.68468 7.09558 2.36727 10.3061 4.13778 12.5772C5.60984 14.4654 10.0648 18.4479 11.5249 19.7369C13.9229 18.4479 18.3778 14.4654 19.8499 12.5772C21.6204 10.3061 21.3417 7.07538 19.0484 5.17534C16.7551 3.2753 13.7994 3.90317 12 6.00019Z"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                    </button>
+                    </div>
+                    <div class="product-text-container">
+                    <h2>Gold Samsung</h2>
+                    <p class="price">$6000.32</p>
+                    <button class="blue-button">Add to Cart</button>
+                    </div>
+                </li>
+                
+                <!-- 6 -->
+                <li class="product-card">
+                    <div class="product-image-container">
+                    <img src="image/product-cards/06.png" alt="Black Legion" />
+                    <button class="heart-button" aria-label="Add to wishlist">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M12 6.00019C10.2006 3.90317 7.19377 3.2551 4.93923 5.17534C2.68468 7.09558 2.36727 10.3061 4.13778 12.5772C5.60984 14.4654 10.0648 18.4479 11.5249 19.7369C13.9229 18.4479 18.3778 14.4654 19.8499 12.5772C21.6204 10.3061 21.3417 7.07538 19.0484 5.17534C16.7551 3.2753 13.7994 3.90317 12 6.00019Z"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                    </button>
+                    </div>
+                    <div class="product-text-container">
+                    <h2>Black Legion</h2>
+                    <p class="price">$7500.99</p>
+                    <button class="blue-button">Add to Cart</button>
+                    </div>
+                </li>
+
+                <!-- 7 -->
+                <li class="product-card">
+                    <div class="product-image-container">
+                    <img src="image/product-cards/07.png" alt="Asus Tuf Black" />
+                    <button class="heart-button" aria-label="Add to wishlist">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M12 6.00019C10.2006 3.90317 7.19377 3.2551 4.93923 5.17534C2.68468 7.09558 2.36727 10.3061 4.13778 12.5772C5.60984 14.4654 10.0648 18.4479 11.5249 19.7369C13.9229 18.4479 18.3778 14.4654 19.8499 12.5772C21.6204 10.3061 21.3417 7.07538 19.0484 5.17534C16.7551 3.2753 13.7994 3.90317 12 6.00019Z"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                    </button>
+                    </div>
+                    <div class="product-text-container">
+                    <h2>Asus Tuf Black</h2>
+                    <p class="price">$700.99</p>
+                    <button class="blue-button">Add to Cart</button>
+                    </div>
+                </li>
+
+                <!-- 8 -->
+                <li class="product-card">
+                    <div class="product-image-container">
+                    <img src="image/product-cards/08.png" alt="Blue Iphone 16" />
+                    <button class="heart-button" aria-label="Add to wishlist">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M12 6.00019C10.2006 3.90317 7.19377 3.2551 4.93923 5.17534C2.68468 7.09558 2.36727 10.3061 4.13778 12.5772C5.60984 14.4654 10.0648 18.4479 11.5249 19.7369C13.9229 18.4479 18.3778 14.4654 19.8499 12.5772C21.6204 10.3061 21.3417 7.07538 19.0484 5.17534C16.7551 3.2753 13.7994 3.90317 12 6.00019Z"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                    </button>
+                    </div>
+                    <div class="product-text-container">
+                    <h2>Blue Iphone 16</h2>
+                    <p class="price">$700.99</p>
+                    <button class="blue-button">Add to Cart</button>
+                    </div>
+                </li>
+            </ul>
+        </div>
+        </section>
+
+        <!-- Headphones -->
+        <section class="product-section" id="headphones" id="product-section-all" aria-label="All Electronics">
+        <div class="product-section-top-container">
+            <div class="section-category-container">
+            <div class="section-category-type">
+                <span class="blue-line" aria-hidden="true"></span>
+                <span class="section-category-text">Headphones</span>
+            </div>
+            <h1>Discover Our Headphones</h1>
+            </div>
+            <div class="slideshow-buttons-container" data-slideshow="all">
+            <button class="slideshow-button prev-button" type="button" aria-label="Previous slide">
+                <svg viewBox="0 0 24 24" width="30" height="30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M15 6L9 12L15 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+            </button>
+            <button class="slideshow-button next-button" type="button" aria-label="Next slide">
+                <svg viewBox="0 0 24 24" width="30" height="30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M9 6L15 12L9 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+            </button>
+            </div>
+        </div>
+
+        <div class="product-cards-container">
+            <ul>
+                <!-- 1 -->
+                <li class="product-card">
+                    <div class="product-image-container">
+                    <img src="image/Headphones/001.png" alt="Lavender Headphones" />
+                    <button class="heart-button" aria-label="Add to wishlist">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M12 6.00019C10.2006 3.90317 7.19377 3.2551 4.93923 5.17534C2.68468 7.09558 2.36727 10.3061 4.13778 12.5772C5.60984 14.4654 10.0648 18.4479 11.5249 19.7369C13.9229 18.4479 18.3778 14.4654 19.8499 12.5772C21.6204 10.3061 21.3417 7.07538 19.0484 5.17534C16.7551 3.2753 13.7994 3.90317 12 6.00019Z"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                    </button>
+                    </div>
+                    <div class="product-text-container">
+                    <h2>Lavender Headphones</h2>
+                    <p class="price">$100.79</p>
+                    <button class="blue-button">Add to Cart</button>
+                    </div>
+                </li>
+
+                <!-- 2 -->
+                <li class="product-card">
+                    <div class="product-image-container">
+                    <img src="image/Headphones/002.png" alt="Blue Headphones" />
+                    <button class="heart-button" aria-label="Add to wishlist">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M12 6.00019C10.2006 3.90317 7.19377 3.2551 4.93923 5.17534C2.68468 7.09558 2.36727 10.3061 4.13778 12.5772C5.60984 14.4654 10.0648 18.4479 11.5249 19.7369C13.9229 18.4479 18.3778 14.4654 19.8499 12.5772C21.6204 10.3061 21.3417 7.07538 19.0484 5.17534C16.7551 3.2753 13.7994 3.90317 12 6.00019Z"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                    </button>
+                    </div>
+                    <div class="product-text-container">
+                    <h2>Blue Headphones</h2>
+                    <p class="price">$160.9</p>
+                    <button class="blue-button">Add to Cart</button>
+                    </div>
+                </li>
+
+                <!-- 3 -->
+                <li class="product-card">
+                    <div class="product-image-container">
+                    <img src="image/Headphones/003.png" alt="Artic Blue Headphones" />
+                    <button class="heart-button" aria-label="Add to wishlist">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M12 6.00019C10.2006 3.90317 7.19377 3.2551 4.93923 5.17534C2.68468 7.09558 2.36727 10.3061 4.13778 12.5772C5.60984 14.4654 10.0648 18.4479 11.5249 19.7369C13.9229 18.4479 18.3778 14.4654 19.8499 12.5772C21.6204 10.3061 21.3417 7.07538 19.0484 5.17534C16.7551 3.2753 13.7994 3.90317 12 6.00019Z"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                    </button>
+                    </div>
+                    <div class="product-text-container">
+                    <h2>Artic Blue Headphones</h2>
+                    <p class="price">$560.49</p>
+                    <button class="blue-button">Add to Cart</button>
+                    </div>
+                </li>
+
+                <!-- 4 -->
+                <li class="product-card">
+                    <div class="product-image-container">
+                    <img src="image/Headphones/004.png" alt="Pine Green" />
+                    <button class="heart-button" aria-label="Add to wishlist">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M12 6.00019C10.2006 3.90317 7.19377 3.2551 4.93923 5.17534C2.68468 7.09558 2.36727 10.3061 4.13778 12.5772C5.60984 14.4654 10.0648 18.4479 11.5249 19.7369C13.9229 18.4479 18.3778 14.4654 19.8499 12.5772C21.6204 10.3061 21.3417 7.07538 19.0484 5.17534C16.7551 3.2753 13.7994 3.90317 12 6.00019Z"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                    </button>
+                    </div>
+                    <div class="product-text-container">
+                    <h2>Pine Green</h2>
+                    <p class="price">$730.50</p>
+                    <button class="blue-button">Add to Cart</button>
+                    </div>
+                </li>
+
+                <!-- 5 -->
+                <li class="product-card">
+                    <div class="product-image-container">
+                    <img src="image/Headphones/005.png" alt="Black Headphones" />
+                    <button class="heart-button" aria-label="Add to wishlist">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M12 6.00019C10.2006 3.90317 7.19377 3.2551 4.93923 5.17534C2.68468 7.09558 2.36727 10.3061 4.13778 12.5772C5.60984 14.4654 10.0648 18.4479 11.5249 19.7369C13.9229 18.4479 18.3778 14.4654 19.8499 12.5772C21.6204 10.3061 21.3417 7.07538 19.0484 5.17534C16.7551 3.2753 13.7994 3.90317 12 6.00019Z"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                    </button>
+                    </div>
+                    <div class="product-text-container">
+                    <h2>Black Headphones</h2>
+                    <p class="price">$340.12</p>
+                    <button class="blue-button">Add to Cart</button>
+                    </div>
+                </li>
+                
+                <!-- 6 -->
+                <li class="product-card">
+                    <div class="product-image-container">
+                    <img src="image/Headphones/006.png" alt="Purple Headphones" />
+                    <button class="heart-button" aria-label="Add to wishlist">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M12 6.00019C10.2006 3.90317 7.19377 3.2551 4.93923 5.17534C2.68468 7.09558 2.36727 10.3061 4.13778 12.5772C5.60984 14.4654 10.0648 18.4479 11.5249 19.7369C13.9229 18.4479 18.3778 14.4654 19.8499 12.5772C21.6204 10.3061 21.3417 7.07538 19.0484 5.17534C16.7551 3.2753 13.7994 3.90317 12 6.00019Z"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                    </button>
+                    </div>
+                    <div class="product-text-container">
+                    <h2>Purple Headphones</h2>
+                    <p class="price">$200.87</p>
+                    <button class="blue-button">Add to Cart</button>
+                    </div>
+                </li>
+
+                <!-- 7 -->
+                <li class="product-card">
+                    <div class="product-image-container">
+                    <img src="image/Headphones/007.png" alt="Pastel Pink Headphones" />
+                    <button class="heart-button" aria-label="Add to wishlist">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M12 6.00019C10.2006 3.90317 7.19377 3.2551 4.93923 5.17534C2.68468 7.09558 2.36727 10.3061 4.13778 12.5772C5.60984 14.4654 10.0648 18.4479 11.5249 19.7369C13.9229 18.4479 18.3778 14.4654 19.8499 12.5772C21.6204 10.3061 21.3417 7.07538 19.0484 5.17534C16.7551 3.2753 13.7994 3.90317 12 6.00019Z"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                    </button>
+                    </div>
+                    <div class="product-text-container">
+                    <h2>Pastel Pink Headphones</h2>
+                    <p class="price">$500.20</p>
+                    <button class="blue-button">Add to Cart</button>
+                    </div>
+                </li>
+
+                <!-- 8 -->
+                <li class="product-card">
+                    <div class="product-image-container">
+                    <img src="image/Headphones/008.png" alt="Navy Blue Headphones" />
+                    <button class="heart-button" aria-label="Add to wishlist">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M12 6.00019C10.2006 3.90317 7.19377 3.2551 4.93923 5.17534C2.68468 7.09558 2.36727 10.3061 4.13778 12.5772C5.60984 14.4654 10.0648 18.4479 11.5249 19.7369C13.9229 18.4479 18.3778 14.4654 19.8499 12.5772C21.6204 10.3061 21.3417 7.07538 19.0484 5.17534C16.7551 3.2753 13.7994 3.90317 12 6.00019Z"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                    </button>
+                    </div>
+                    <div class="product-text-container">
+                    <h2>Navy Blue Headphones</h2>
+                    <p class="price">$156.30</p>
+                    <button class="blue-button">Add to Cart</button>
+                    </div>
+                </li>
+            </ul>
+        </div>
+        </section>
+
+        <!-- FIRST PROMOTION SECTION -->
+        <div class="promotion-section">
+            <div class="promo-image-container">
+                <img src="image/watch.png" alt="Collection of Smartwatches" />
+            </div>
+            <div class="promo-text-container">
+                <div class="promo-heading">
+                    <span class="blue-line"></span>
+                    <h1>New Collection</h1>
+                </div>
+                <h2>Explore The World of Advanced Handwear</h2>
+                <p>
+                    Discover our latest collection of smartwatches that combine cutting-edge technology with stylish
+                    design. Stay connected, track your fitness, and enhance your lifestyle with our range of
+                    high-performance smartwatches.
+                </p>
+                <a href="#smartwatch" class="blue-button" style="text-align: center;">
+                    Shop Now
+                </a>
+            </div>
+        </div>
+        <!-- END OF FIRST PROMOTION SECTION -->
+
+        <!-- Smartwatch -->
+        <section id="smartwatch" class="product-section" id="product-section-all" aria-label="All Electronics">
+        <div class="product-section-top-container">
+            <div class="section-category-container">
+            <div class="section-category-type">
+                <span class="blue-line" aria-hidden="true"></span>
+                <span class="section-category-text">Smartwatch</span>
+            </div>
+            <h1>New Handwear Collection</h1>
+            </div>
+            <div class="slideshow-buttons-container" data-slideshow="all">
+            <button class="slideshow-button prev-button" type="button" aria-label="Previous slide">
+                <svg viewBox="0 0 24 24" width="30" height="30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M15 6L9 12L15 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+            </button>
+            <button class="slideshow-button next-button" type="button" aria-label="Next slide">
+                <svg viewBox="0 0 24 24" width="30" height="30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M9 6L15 12L9 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+            </button>
+            </div>
+        </div>
+
+        <div class="product-cards-container">
+            <ul>
+                <!-- 1 -->
+                <li class="product-card">
+                    <div class="product-image-container">
+                    <img src="image/Smartwatch/1.png" alt="Black Smartwatch" />
+                    <button class="heart-button" aria-label="Add to wishlist">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M12 6.00019C10.2006 3.90317 7.19377 3.2551 4.93923 5.17534C2.68468 7.09558 2.36727 10.3061 4.13778 12.5772C5.60984 14.4654 10.0648 18.4479 11.5249 19.7369C13.9229 18.4479 18.3778 14.4654 19.8499 12.5772C21.6204 10.3061 21.3417 7.07538 19.0484 5.17534C16.7551 3.2753 13.7994 3.90317 12 6.00019Z"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                    </button>
+                    </div>
+                    <div class="product-text-container">
+                    <h2>Black Smartwatch</h2>
+                    <p class="price">$320.29</p>
+                    <button class="blue-button">Add to Cart</button>
+                    </div>
+                </li>
+
+                <!-- 2 -->
+                <li class="product-card">
+                    <div class="product-image-container">
+                    <img src="image/Smartwatch/2.png" alt="Starlight Smartwatch" />
+                    <button class="heart-button" aria-label="Add to wishlist">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M12 6.00019C10.2006 3.90317 7.19377 3.2551 4.93923 5.17534C2.68468 7.09558 2.36727 10.3061 4.13778 12.5772C5.60984 14.4654 10.0648 18.4479 11.5249 19.7369C13.9229 18.4479 18.3778 14.4654 19.8499 12.5772C21.6204 10.3061 21.3417 7.07538 19.0484 5.17534C16.7551 3.2753 13.7994 3.90317 12 6.00019Z"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                    </button>
+                    </div>
+                    <div class="product-text-container">
+                    <h2>Starlight Smartwatch</h2>
+                    <p class="price">$390.9</p>
+                    <button class="blue-button">Add to Cart</button>
+                    </div>
+                </li>
+
+                <!-- 3 -->
+                <li class="product-card">
+                    <div class="product-image-container">
+                    <img src="image/Smartwatch/3.png" alt="Navy Blue Smartwatch" />
+                    <button class="heart-button" aria-label="Add to wishlist">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M12 6.00019C10.2006 3.90317 7.19377 3.2551 4.93923 5.17534C2.68468 7.09558 2.36727 10.3061 4.13778 12.5772C5.60984 14.4654 10.0648 18.4479 11.5249 19.7369C13.9229 18.4479 18.3778 14.4654 19.8499 12.5772C21.6204 10.3061 21.3417 7.07538 19.0484 5.17534C16.7551 3.2753 13.7994 3.90317 12 6.00019Z"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                    </button>
+                    </div>
+                    <div class="product-text-container">
+                    <h2>Navy Blue Smartwatch</h2>
+                    <p class="price">$510.9</p>
+                    <button class="blue-button">Add to Cart</button>
+                    </div>
+                </li>
+
+                <!-- 4 -->
+                <li class="product-card">
+                    <div class="product-image-container">
+                    <img src="image/Smartwatch/4.png" alt="Yellow Smartwatch" />
+                    <button class="heart-button" aria-label="Add to wishlist">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M12 6.00019C10.2006 3.90317 7.19377 3.2551 4.93923 5.17534C2.68468 7.09558 2.36727 10.3061 4.13778 12.5772C5.60984 14.4654 10.0648 18.4479 11.5249 19.7369C13.9229 18.4479 18.3778 14.4654 19.8499 12.5772C21.6204 10.3061 21.3417 7.07538 19.0484 5.17534C16.7551 3.2753 13.7994 3.90317 12 6.00019Z"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                    </button>
+                    </div>
+                    <div class="product-text-container">
+                    <h2>Yellow Smartwatch</h2>
+                    <p class="price">$421.10</p>
+                    <button class="blue-button">Add to Cart</button>
+                    </div>
+                </li>
+
+                <!-- 5 -->
+                <li class="product-card">
+                    <div class="product-image-container">
+                    <img src="image/Smartwatch/5.png" alt="Orange Smartwatch" />
+                    <button class="heart-button" aria-label="Add to wishlist">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M12 6.00019C10.2006 3.90317 7.19377 3.2551 4.93923 5.17534C2.68468 7.09558 2.36727 10.3061 4.13778 12.5772C5.60984 14.4654 10.0648 18.4479 11.5249 19.7369C13.9229 18.4479 18.3778 14.4654 19.8499 12.5772C21.6204 10.3061 21.3417 7.07538 19.0484 5.17534C16.7551 3.2753 13.7994 3.90317 12 6.00019Z"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                    </button>
+                    </div>
+                    <div class="product-text-container">
+                    <h2>Orange Smartwatch</h2>
+                    <p class="price">$345.2</p>
+                    <button class="blue-button">Add to Cart</button>
+                    </div>
+                </li>
+                
+                <!-- 6 -->
+                <li class="product-card">
+                    <div class="product-image-container">
+                    <img src="image/Smartwatch/6.png" alt="Purple Smartwatch" />
+                    <button class="heart-button" aria-label="Add to wishlist">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M12 6.00019C10.2006 3.90317 7.19377 3.2551 4.93923 5.17534C2.68468 7.09558 2.36727 10.3061 4.13778 12.5772C5.60984 14.4654 10.0648 18.4479 11.5249 19.7369C13.9229 18.4479 18.3778 14.4654 19.8499 12.5772C21.6204 10.3061 21.3417 7.07538 19.0484 5.17534C16.7551 3.2753 13.7994 3.90317 12 6.00019Z"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                    </button>
+                    </div>
+                    <div class="product-text-container">
+                    <h2>Purple Smartwatch</h2>
+                    <p class="price">$230.87</p>
+                    <button class="blue-button">Add to Cart</button>
+                    </div>
+                </li>
+
+                <!-- 7 -->
+                <li class="product-card">
+                    <div class="product-image-container">
+                    <img src="image/Smartwatch/7.png" alt="Rose Gold Smartwatch" />
+                    <button class="heart-button" aria-label="Add to wishlist">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M12 6.00019C10.2006 3.90317 7.19377 3.2551 4.93923 5.17534C2.68468 7.09558 2.36727 10.3061 4.13778 12.5772C5.60984 14.4654 10.0648 18.4479 11.5249 19.7369C13.9229 18.4479 18.3778 14.4654 19.8499 12.5772C21.6204 10.3061 21.3417 7.07538 19.0484 5.17534C16.7551 3.2753 13.7994 3.90317 12 6.00019Z"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                    </button>
+                    </div>
+                    <div class="product-text-container">
+                    <h2>Rose Gold Smartwatch</h2>
+                    <p class="price">$500.20</p>
+                    <button class="blue-button">Add to Cart</button>
+                    </div>
+                </li>
+
+                <!-- 8 -->
+                <li class="product-card">
+                    <div class="product-image-container">
+                    <img src="image/Smartwatch/8.png" alt="Navy Tablets" />
+                    <button class="heart-button" aria-label="Add to wishlist">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M12 6.00019C10.2006 3.90317 7.19377 3.2551 4.93923 5.17534C2.68468 7.09558 2.36727 10.3061 4.13778 12.5772C5.60984 14.4654 10.0648 18.4479 11.5249 19.7369C13.9229 18.4479 18.3778 14.4654 19.8499 12.5772C21.6204 10.3061 21.3417 7.07538 19.0484 5.17534C16.7551 3.2753 13.7994 3.90317 12 6.00019Z"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                    </button>
+                    </div>
+                    <div class="product-text-container">
+                    <h2>Light Blue Smartwatch</h2>
+                    <p class="price">$156.30</p>
+                    <button class="blue-button">Add to Cart</button>
+                    </div>
+                </li>
+            </ul>
+        </div>
+        </section>
+
+        <!-- Mobile -->
+        <section class="product-section" id="mobile" id="product-section-all" aria-label="All Electronics">
+        <div class="product-section-top-container">
+            <div class="section-category-container">
+            <div class="section-category-type">
+                <span class="blue-line" aria-hidden="true"></span>
+                <span class="section-category-text">Mobile</span>
+            </div>
+            <h1>Discover Our Mobiles</h1>
+            </div>
+            <div class="slideshow-buttons-container" data-slideshow="all">
+            <button class="slideshow-button prev-button" type="button" aria-label="Previous slide">
+                <svg viewBox="0 0 24 24" width="30" height="30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M15 6L9 12L15 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+            </button>
+            <button class="slideshow-button next-button" type="button" aria-label="Next slide">
+                <svg viewBox="0 0 24 24" width="30" height="30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M9 6L15 12L9 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+            </button>
+            </div>
+        </div>
+
+        <div class="product-cards-container">
+            <ul>
+                <!-- 1 -->
+                <li class="product-card">
+                    <div class="product-image-container">
+                    <img src="image/Mobile/0001.png" alt="Titanium Phone" />
+                    <button class="heart-button" aria-label="Add to wishlist">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M12 6.00019C10.2006 3.90317 7.19377 3.2551 4.93923 5.17534C2.68468 7.09558 2.36727 10.3061 4.13778 12.5772C5.60984 14.4654 10.0648 18.4479 11.5249 19.7369C13.9229 18.4479 18.3778 14.4654 19.8499 12.5772C21.6204 10.3061 21.3417 7.07538 19.0484 5.17534C16.7551 3.2753 13.7994 3.90317 12 6.00019Z"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                    </button>
+                    </div>
+                    <div class="product-text-container">
+                    <h2>Natural Titanium Phone</h2>
+                    <p class="price">$8014.19</p>
+                    <button class="blue-button">Add to Cart</button>
+                    </div>
+                </li>
+
+                <!-- 2 -->
+                <li class="product-card">
+                    <div class="product-image-container">
+                    <img src="image/Mobile/0002.png" alt="Black Titanium Phone" />
+                    <button class="heart-button" aria-label="Add to wishlist">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M12 6.00019C10.2006 3.90317 7.19377 3.2551 4.93923 5.17534C2.68468 7.09558 2.36727 10.3061 4.13778 12.5772C5.60984 14.4654 10.0648 18.4479 11.5249 19.7369C13.9229 18.4479 18.3778 14.4654 19.8499 12.5772C21.6204 10.3061 21.3417 7.07538 19.0484 5.17534C16.7551 3.2753 13.7994 3.90317 12 6.00019Z"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                    </button>
+                    </div>
+                    <div class="product-text-container">
+                    <h2>Black Titanium Phone</h2>
+                    <p class="price">$7090.9</p>
+                    <button class="blue-button">Add to Cart</button>
+                    </div>
+                </li>
+
+                <!-- 3 -->
+                <li class="product-card">
+                    <div class="product-image-container">
+                    <img src="image/Mobile/0003.png" alt="Blue Phone" />
+                    <button class="heart-button" aria-label="Add to wishlist">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M12 6.00019C10.2006 3.90317 7.19377 3.2551 4.93923 5.17534C2.68468 7.09558 2.36727 10.3061 4.13778 12.5772C5.60984 14.4654 10.0648 18.4479 11.5249 19.7369C13.9229 18.4479 18.3778 14.4654 19.8499 12.5772C21.6204 10.3061 21.3417 7.07538 19.0484 5.17534C16.7551 3.2753 13.7994 3.90317 12 6.00019Z"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                    </button>
+                    </div>
+                    <div class="product-text-container">
+                    <h2>Blue Phone</h2>
+                    <p class="price">$6879.9</p>
+                    <button class="blue-button">Add to Cart</button>
+                    </div>
+                </li>
+
+                <!-- 4 -->
+                <li class="product-card">
+                    <div class="product-image-container">
+                    <img src="image/Mobile/0004.png" alt="Mint Green Phone" />
+                    <button class="heart-button" aria-label="Add to wishlist">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M12 6.00019C10.2006 3.90317 7.19377 3.2551 4.93923 5.17534C2.68468 7.09558 2.36727 10.3061 4.13778 12.5772C5.60984 14.4654 10.0648 18.4479 11.5249 19.7369C13.9229 18.4479 18.3778 14.4654 19.8499 12.5772C21.6204 10.3061 21.3417 7.07538 19.0484 5.17534C16.7551 3.2753 13.7994 3.90317 12 6.00019Z"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                    </button>
+                    </div>
+                    <div class="product-text-container">
+                    <h2>Mint Green Phone</h2>
+                    <p class="price">$6321.17</p>
+                    <button class="blue-button">Add to Cart</button>
+                    </div>
+                </li>
+
+                <!-- 5 -->
+                <li class="product-card">
+                    <div class="product-image-container">
+                    <img src="image/Mobile/0005.png" alt="Deep Purple Phone" />
+                    <button class="heart-button" aria-label="Add to wishlist">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M12 6.00019C10.2006 3.90317 7.19377 3.2551 4.93923 5.17534C2.68468 7.09558 2.36727 10.3061 4.13778 12.5772C5.60984 14.4654 10.0648 18.4479 11.5249 19.7369C13.9229 18.4479 18.3778 14.4654 19.8499 12.5772C21.6204 10.3061 21.3417 7.07538 19.0484 5.17534C16.7551 3.2753 13.7994 3.90317 12 6.00019Z"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                    </button>
+                    </div>
+                    <div class="product-text-container">
+                    <h2>Deep Purple Phone</h2>
+                    <p class="price">$8225.2</p>
+                    <button class="blue-button">Add to Cart</button>
+                    </div>
+                </li>
+                
+                <!-- 6 -->
+                <li class="product-card">
+                    <div class="product-image-container">
+                    <img src="image/Mobile/0006.png" alt="Pearl White Phone" />
+                    <button class="heart-button" aria-label="Add to wishlist">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M12 6.00019C10.2006 3.90317 7.19377 3.2551 4.93923 5.17534C2.68468 7.09558 2.36727 10.3061 4.13778 12.5772C5.60984 14.4654 10.0648 18.4479 11.5249 19.7369C13.9229 18.4479 18.3778 14.4654 19.8499 12.5772C21.6204 10.3061 21.3417 7.07538 19.0484 5.17534C16.7551 3.2753 13.7994 3.90317 12 6.00019Z"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                    </button>
+                    </div>
+                    <div class="product-text-container">
+                    <h2>Pearl White Phone</h2>
+                    <p class="price">$8930.87</p>
+                    <button class="blue-button">Add to Cart</button>
+                    </div>
+                </li>
+
+                <!-- 7 -->
+                <li class="product-card">
+                    <div class="product-image-container">
+                    <img src="image/Mobile/0007.png" alt="Sierra Blue Phone" />
+                    <button class="heart-button" aria-label="Add to wishlist">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M12 6.00019C10.2006 3.90317 7.19377 3.2551 4.93923 5.17534C2.68468 7.09558 2.36727 10.3061 4.13778 12.5772C5.60984 14.4654 10.0648 18.4479 11.5249 19.7369C13.9229 18.4479 18.3778 14.4654 19.8499 12.5772C21.6204 10.3061 21.3417 7.07538 19.0484 5.17534C16.7551 3.2753 13.7994 3.90317 12 6.00019Z"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                    </button>
+                    </div>
+                    <div class="product-text-container">
+                    <h2>Sierra Blue Phone</h2>
+                    <p class="price">$7980.20</p>
+                    <button class="blue-button">Add to Cart</button>
+                    </div>
+                </li>
+
+                <!-- 8 -->
+                <li class="product-card">
+                    <div class="product-image-container">
+                    <img src="image/Mobile/0008.png" alt="Orange Phone" />
+                    <button class="heart-button" aria-label="Add to wishlist">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M12 6.00019C10.2006 3.90317 7.19377 3.2551 4.93923 5.17534C2.68468 7.09558 2.36727 10.3061 4.13778 12.5772C5.60984 14.4654 10.0648 18.4479 11.5249 19.7369C13.9229 18.4479 18.3778 14.4654 19.8499 12.5772C21.6204 10.3061 21.3417 7.07538 19.0484 5.17534C16.7551 3.2753 13.7994 3.90317 12 6.00019Z"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                    </button>
+                    </div>
+                    <div class="product-text-container">
+                    <h2>Orange Phone</h2>
+                    <p class="price">$8956.30</p>
+                    <button class="blue-button">Add to Cart</button>
+                    </div>
+                </li>
+            </ul>
+        </div>
+        </section>
+
+        <!-- SECOND PROMOTION SECTION -->
+        <div class="promotion-section">
+            <div class="promo-image-container">
+                <img src="image/mobile.png" alt="Collection of Mobile section" />
+            </div>
+            <div class="promo-text-container">
+                <div class="promo-heading">
+                    <span class="blue-line"></span>
+                    <h1>Summer Collection</h1>
+                </div>
+                <h2>Relish The Flavour <br>Of Fresh Warmth</h2>
+                <p>
+                    Dive into our summer collection of mobile devices designed to keep you connected and entertained
+                    wherever you go. With vibrant displays, powerful performance, and sleek designs, our summer mobiles
+                    are perfect for capturing memories and staying in touch during your sunny adventures.
+                </p>
+                <a href="#mobile" class="blue-button" style="text-align: center;">
+                    Shop Now
+                </a>
+            </div>
+        </div>
+        <!-- END SECOND PROMOTION SECTION -->
+
+        <!-- Tablet -->
+        <section class="product-section" id="product-section-all" aria-label="All Electronics">
+        <div class="product-section-top-container">
+            <div class="section-category-container">
+            <div class="section-category-type">
+                <span class="blue-line" aria-hidden="true"></span>
+                <span class="section-category-text">Tablet</span>
+            </div>
+            <h1>Explore Our Tablets</h1>
+            </div>
+            <div class="slideshow-buttons-container" data-slideshow="all">
+            <button class="slideshow-button prev-button" type="button" aria-label="Previous slide">
+                <svg viewBox="0 0 24 24" width="30" height="30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M15 6L9 12L15 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+            </button>
+            <button class="slideshow-button next-button" type="button" aria-label="Next slide">
+                <svg viewBox="0 0 24 24" width="30" height="30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M9 6L15 12L9 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+            </button>
+            </div>
+        </div>
+
+        <div class="product-cards-container">
+            <ul>
+                <!-- 1 -->
+                <li class="product-card">
+                    <div class="product-image-container">
+                    <img src="image/tablet/t1.png" alt="Blue Tablet" />
+                    <button class="heart-button" aria-label="Add to wishlist">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M12 6.00019C10.2006 3.90317 7.19377 3.2551 4.93923 5.17534C2.68468 7.09558 2.36727 10.3061 4.13778 12.5772C5.60984 14.4654 10.0648 18.4479 11.5249 19.7369C13.9229 18.4479 18.3778 14.4654 19.8499 12.5772C21.6204 10.3061 21.3417 7.07538 19.0484 5.17534C16.7551 3.2753 13.7994 3.90317 12 6.00019Z"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                    </button>
+                    </div>
+                    <div class="product-text-container">
+                    <h2>Blue Tablet</h2>
+                    <p class="price">$7214.19</p>
+                    <button class="blue-button">Add to Cart</button>
+                    </div>
+                </li>
+
+                <!-- 2 -->
+                <li class="product-card">
+                    <div class="product-image-container">
+                    <img src="image/tablet/t2.png" alt="Pink Tablet" />
+                    <button class="heart-button" aria-label="Add to wishlist">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M12 6.00019C10.2006 3.90317 7.19377 3.2551 4.93923 5.17534C2.68468 7.09558 2.36727 10.3061 4.13778 12.5772C5.60984 14.4654 10.0648 18.4479 11.5249 19.7369C13.9229 18.4479 18.3778 14.4654 19.8499 12.5772C21.6204 10.3061 21.3417 7.07538 19.0484 5.17534C16.7551 3.2753 13.7994 3.90317 12 6.00019Z"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                    </button>
+                    </div>
+                    <div class="product-text-container">
+                    <h2>Pink Tablet</h2>
+                    <p class="price">$7140.9</p>
+                    <button class="blue-button">Add to Cart</button>
+                    </div>
+                </li>
+
+                <!-- 3 -->
+                <li class="product-card">
+                    <div class="product-image-container">
+                    <img src="image/tablet/t3.png" alt="Space Gray Tablet" />
+                    <button class="heart-button" aria-label="Add to wishlist">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M12 6.00019C10.2006 3.90317 7.19377 3.2551 4.93923 5.17534C2.68468 7.09558 2.36727 10.3061 4.13778 12.5772C5.60984 14.4654 10.0648 18.4479 11.5249 19.7369C13.9229 18.4479 18.3778 14.4654 19.8499 12.5772C21.6204 10.3061 21.3417 7.07538 19.0484 5.17534C16.7551 3.2753 13.7994 3.90317 12 6.00019Z"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                    </button>
+                    </div>
+                    <div class="product-text-container">
+                    <h2>Space Gray Tablet</h2>
+                    <p class="price">$7871.9</p>
+                    <button class="blue-button">Add to Cart</button>
+                    </div>
+                </li>
+
+                <!-- 4 -->
+                <li class="product-card">
+                    <div class="product-image-container">
+                    <img src="image/tablet/t4.png" alt="Starlight Tablet" />
+                    <button class="heart-button" aria-label="Add to wishlist">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M12 6.00019C10.2006 3.90317 7.19377 3.2551 4.93923 5.17534C2.68468 7.09558 2.36727 10.3061 4.13778 12.5772C5.60984 14.4654 10.0648 18.4479 11.5249 19.7369C13.9229 18.4479 18.3778 14.4654 19.8499 12.5772C21.6204 10.3061 21.3417 7.07538 19.0484 5.17534C16.7551 3.2753 13.7994 3.90317 12 6.00019Z"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                    </button>
+                    </div>
+                    <div class="product-text-container">
+                    <h2>Starlight Tablet</h2>
+                    <p class="price">$7291.17</p>
+                    <button class="blue-button">Add to Cart</button>
+                    </div>
+                </li>
+
+                <!-- 5 -->
+                <li class="product-card">
+                    <div class="product-image-container">
+                    <img src="image/tablet/t5.png" alt="Rose Gold Tablet" />
+                    <button class="heart-button" aria-label="Add to wishlist">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M12 6.00019C10.2006 3.90317 7.19377 3.2551 4.93923 5.17534C2.68468 7.09558 2.36727 10.3061 4.13778 12.5772C5.60984 14.4654 10.0648 18.4479 11.5249 19.7369C13.9229 18.4479 18.3778 14.4654 19.8499 12.5772C21.6204 10.3061 21.3417 7.07538 19.0484 5.17534C16.7551 3.2753 13.7994 3.90317 12 6.00019Z"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                    </button>
+                    </div>
+                    <div class="product-text-container">
+                    <h2>Rose Gold Tablet</h2>
+                    <p class="price">$7195.2</p>
+                    <button class="blue-button">Add to Cart</button>
+                    </div>
+                </li>
+                
+                <!-- 6 -->
+                <li class="product-card">
+                    <div class="product-image-container">
+                    <img src="image/tablet/t6.png" alt="Purple Tablet" />
+                    <button class="heart-button" aria-label="Add to wishlist">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M12 6.00019C10.2006 3.90317 7.19377 3.2551 4.93923 5.17534C2.68468 7.09558 2.36727 10.3061 4.13778 12.5772C5.60984 14.4654 10.0648 18.4479 11.5249 19.7369C13.9229 18.4479 18.3778 14.4654 19.8499 12.5772C21.6204 10.3061 21.3417 7.07538 19.0484 5.17534C16.7551 3.2753 13.7994 3.90317 12 6.00019Z"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                    </button>
+                    </div>
+                    <div class="product-text-container">
+                    <h2>Purple Tablet</h2>
+                    <p class="price">7430.87</p>
+                    <button class="blue-button">Add to Cart</button>
+                    </div>
+                </li>
+
+                <!-- 7 -->
+                <li class="product-card">
+                    <div class="product-image-container">
+                    <img src="image/tablet/t7.png" alt="White Tablet" />
+                    <button class="heart-button" aria-label="Add to wishlist">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M12 6.00019C10.2006 3.90317 7.19377 3.2551 4.93923 5.17534C2.68468 7.09558 2.36727 10.3061 4.13778 12.5772C5.60984 14.4654 10.0648 18.4479 11.5249 19.7369C13.9229 18.4479 18.3778 14.4654 19.8499 12.5772C21.6204 10.3061 21.3417 7.07538 19.0484 5.17534C16.7551 3.2753 13.7994 3.90317 12 6.00019Z"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                    </button>
+                    </div>
+                    <div class="product-text-container">
+                    <h2>White Tablet</h2>
+                    <p class="price">$7980.20</p>
+                    <button class="blue-button">Add to Cart</button>
+                    </div>
+                </li>
+
+                <!-- 8 -->
+                <li class="product-card">
+                    <div class="product-image-container">
+                    <img src="image/tablet/t8.png" alt="Yellow Tablet" />
+                    <button class="heart-button" aria-label="Add to wishlist">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M12 6.00019C10.2006 3.90317 7.19377 3.2551 4.93923 5.17534C2.68468 7.09558 2.36727 10.3061 4.13778 12.5772C5.60984 14.4654 10.0648 18.4479 11.5249 19.7369C13.9229 18.4479 18.3778 14.4654 19.8499 12.5772C21.6204 10.3061 21.3417 7.07538 19.0484 5.17534C16.7551 3.2753 13.7994 3.90317 12 6.00019Z"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                    </button>
+                    </div>
+                    <div class="product-text-container">
+                    <h2>Yellow Tablet</h2>
+                    <p class="price">$7126.30</p>
+                    <button class="blue-button">Add to Cart</button>
+                    </div>
+                </li>
+            </ul>
+        </div>
+        </section>
+
+        <!-- Laptop -->
+        <section class="product-section" id="product-section-all" aria-label="All Electronics">
+        <div class="product-section-top-container">
+            <div class="section-category-container">
+            <div class="section-category-type">
+                <span class="blue-line" aria-hidden="true"></span>
+                <span class="section-category-text">Laptop</span>
+            </div>
+            <h1>Browse Through Our Laptops</h1>
+            </div>
+            <div class="slideshow-buttons-container" data-slideshow="all">
+            <button class="slideshow-button prev-button" type="button" aria-label="Previous slide">
+                <svg viewBox="0 0 24 24" width="30" height="30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M15 6L9 12L15 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+            </button>
+            <button class="slideshow-button next-button" type="button" aria-label="Next slide">
+                <svg viewBox="0 0 24 24" width="30" height="30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M9 6L15 12L9 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+            </button>
+            </div>
+        </div>
+
+        <div class="product-cards-container">
+            <ul>
+                <!-- 1 -->
+                <li class="product-card">
+                    <div class="product-image-container">
+                    <img src="image/laptop/l1.png" alt="Lenovo LOQ Laptop" />
+                    <button class="heart-button" aria-label="Add to wishlist">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M12 6.00019C10.2006 3.90317 7.19377 3.2551 4.93923 5.17534C2.68468 7.09558 2.36727 10.3061 4.13778 12.5772C5.60984 14.4654 10.0648 18.4479 11.5249 19.7369C13.9229 18.4479 18.3778 14.4654 19.8499 12.5772C21.6204 10.3061 21.3417 7.07538 19.0484 5.17534C16.7551 3.2753 13.7994 3.90317 12 6.00019Z"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                    </button>
+                    </div>
+                    <div class="product-text-container">
+                    <h2>Lenovo LOQ Laptop</h2>
+                    <p class="price">$5904.19</p>
+                    <button class="blue-button">Add to Cart</button>
+                    </div>
+                </li>
+
+                <!-- 2 -->
+                <li class="product-card">
+                    <div class="product-image-container">
+                    <img src="image/laptop/l2.png" alt="ASUS TUF Laptop" />
+                    <button class="heart-button" aria-label="Add to wishlist">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M12 6.00019C10.2006 3.90317 7.19377 3.2551 4.93923 5.17534C2.68468 7.09558 2.36727 10.3061 4.13778 12.5772C5.60984 14.4654 10.0648 18.4479 11.5249 19.7369C13.9229 18.4479 18.3778 14.4654 19.8499 12.5772C21.6204 10.3061 21.3417 7.07538 19.0484 5.17534C16.7551 3.2753 13.7994 3.90317 12 6.00019Z"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                    </button>
+                    </div>
+                    <div class="product-text-container">
+                    <h2>ASUS TUF Laptop</h2>
+                    <p class="price">$5240.9</p>
+                    <button class="blue-button">Add to Cart</button>
+                    </div>
+                </li>
+
+                <!-- 3 -->
+                <li class="product-card">
+                    <div class="product-image-container">
+                    <img src="image/laptop/l3.png" alt="MSI Laptop" />
+                    <button class="heart-button" aria-label="Add to wishlist">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M12 6.00019C10.2006 3.90317 7.19377 3.2551 4.93923 5.17534C2.68468 7.09558 2.36727 10.3061 4.13778 12.5772C5.60984 14.4654 10.0648 18.4479 11.5249 19.7369C13.9229 18.4479 18.3778 14.4654 19.8499 12.5772C21.6204 10.3061 21.3417 7.07538 19.0484 5.17534C16.7551 3.2753 13.7994 3.90317 12 6.00019Z"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                    </button>
+                    </div>
+                    <div class="product-text-container">
+                    <h2>MSI Laptop</h2>
+                    <p class="price">$4871.9</p>
+                    <button class="blue-button">Add to Cart</button>
+                    </div>
+                </li>
+
+                <!-- 4 -->
+                <li class="product-card">
+                    <div class="product-image-container">
+                    <img src="image/laptop/l4.png" alt="ASUS ROG Strix Laptop" />
+                    <button class="heart-button" aria-label="Add to wishlist">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M12 6.00019C10.2006 3.90317 7.19377 3.2551 4.93923 5.17534C2.68468 7.09558 2.36727 10.3061 4.13778 12.5772C5.60984 14.4654 10.0648 18.4479 11.5249 19.7369C13.9229 18.4479 18.3778 14.4654 19.8499 12.5772C21.6204 10.3061 21.3417 7.07538 19.0484 5.17534C16.7551 3.2753 13.7994 3.90317 12 6.00019Z"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                    </button>
+                    </div>
+                    <div class="product-text-container">
+                    <h2>ASUS ROG Strix Laptop</h2>
+                    <p class="price">$9900.17</p>
+                    <button class="blue-button">Add to Cart</button>
+                    </div>
+                </li>
+
+                <!-- 5 -->
+                <li class="product-card">
+                    <div class="product-image-container">
+                    <img src="image/laptop/l5.png" alt="Lenovo Legion Laptop" />
+                    <button class="heart-button" aria-label="Add to wishlist">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M12 6.00019C10.2006 3.90317 7.19377 3.2551 4.93923 5.17534C2.68468 7.09558 2.36727 10.3061 4.13778 12.5772C5.60984 14.4654 10.0648 18.4479 11.5249 19.7369C13.9229 18.4479 18.3778 14.4654 19.8499 12.5772C21.6204 10.3061 21.3417 7.07538 19.0484 5.17534C16.7551 3.2753 13.7994 3.90317 12 6.00019Z"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                    </button>
+                    </div>
+                    <div class="product-text-container">
+                    <h2>Lenovo Legion Laptop</h2>
+                    <p class="price">$7195.2</p>
+                    <button class="blue-button">Add to Cart</button>
+                    </div>
+                </li>
+                
+                <!-- 6 -->
+                <li class="product-card">
+                    <div class="product-image-container">
+                    <img src="image/laptop/l6.png" alt="Victus Laptop" />
+                    <button class="heart-button" aria-label="Add to wishlist">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M12 6.00019C10.2006 3.90317 7.19377 3.2551 4.93923 5.17534C2.68468 7.09558 2.36727 10.3061 4.13778 12.5772C5.60984 14.4654 10.0648 18.4479 11.5249 19.7369C13.9229 18.4479 18.3778 14.4654 19.8499 12.5772C21.6204 10.3061 21.3417 7.07538 19.0484 5.17534C16.7551 3.2753 13.7994 3.90317 12 6.00019Z"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                    </button>
+                    </div>
+                    <div class="product-text-container">
+                    <h2>Victus Laptop</h2>
+                    <p class="price">7412.87</p>
+                    <button class="blue-button">Add to Cart</button>
+                    </div>
+                </li>
+
+                <!-- 7 -->
+                <li class="product-card">
+                    <div class="product-image-container">
+                    <img src="image/laptop/l7.png" alt="Macbook Pro Laptop" />
+                    <button class="heart-button" aria-label="Add to wishlist">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M12 6.00019C10.2006 3.90317 7.19377 3.2551 4.93923 5.17534C2.68468 7.09558 2.36727 10.3061 4.13778 12.5772C5.60984 14.4654 10.0648 18.4479 11.5249 19.7369C13.9229 18.4479 18.3778 14.4654 19.8499 12.5772C21.6204 10.3061 21.3417 7.07538 19.0484 5.17534C16.7551 3.2753 13.7994 3.90317 12 6.00019Z"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                    </button>
+                    </div>
+                    <div class="product-text-container">
+                    <h2>Macbook Pro Laptop</h2>
+                    <p class="price">$7450.2</p>
+                    <button class="blue-button">Add to Cart</button>
+                    </div>
+                </li>
+
+                <!-- 8 -->
+                <li class="product-card">
+                    <div class="product-image-container">
+                    <img src="image/laptop/l8.png" alt="Samsung Laptop" />
+                    <button class="heart-button" aria-label="Add to wishlist">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M12 6.00019C10.2006 3.90317 7.19377 3.2551 4.93923 5.17534C2.68468 7.09558 2.36727 10.3061 4.13778 12.5772C5.60984 14.4654 10.0648 18.4479 11.5249 19.7369C13.9229 18.4479 18.3778 14.4654 19.8499 12.5772C21.6204 10.3061 21.3417 7.07538 19.0484 5.17534C16.7551 3.2753 13.7994 3.90317 12 6.00019Z"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                    </button>
+                    </div>
+                    <div class="product-text-container">
+                    <h2>Samsung Laptop</h2>
+                    <p class="price">$7236.30</p>
+                    <button class="blue-button">Add to Cart</button>
+                    </div>
+                </li>
+            </ul>
+        </div>
+        </section>
+    </main>
+
+    <script>
+    document.querySelectorAll('nav a[href^="#"]').forEach(link => {
+    link.addEventListener('click', function(e) {
+        e.preventDefault();
+        const targetId = this.getAttribute('href');
+        const target = document.querySelector(targetId);
+
+        if (target) {
+        const navbarHeight = document.querySelector('nav').offsetHeight;
+        const targetPosition = target.getBoundingClientRect().top + window.pageYOffset - navbarHeight + 5; // +5 agar pas di atas judul
+        window.scrollTo({ top: targetPosition, behavior: 'smooth' });
+        }
+    });
+    });
+    </script>
+
+    <script src="script.js"></script>
+</body>
+<footer id="footer">
+    <div id="footer-top">
+        <img src="image/logo.png" alt="Voltify Logo" width="180" height="180" />
+        
+        <div id="footer-socials-wrapper">
+        <div class="footer-social">
+            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" class="bi bi-telephone-fill" viewBox="0 0 16 16">
+            <path fill-rule="evenodd" d="M1.885.511a1.745 1.745 0 0 1 2.61.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.68.68 0 0 0 .178.643l2.457 2.457a.68.68 0 0 0 .644.178l2.189-.547a1.75 1.75 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.6 18.6 0 0 1-7.01-4.42 18.6 18.6 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877z"/>
+            </svg>
+            <span>0834-7892-0908</span>
+        </div>
+
+        <div class="footer-social">
+            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" class="bi bi-telegram" viewBox="0 0 16 16">
+            <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M8.287 5.906q-1.168.486-4.666 2.01-.567.225-.595.442c-.03.243.275.339.69.47l.175.055c.408.133.958.288 1.243.294q.39.01.868-.32 3.269-2.206 3.374-2.23c.05-.012.12-.026.166.016s.042.12.037.141c-.03.129-1.227 1.241-1.846 1.817-.193.18-.33.307-.358.336a8 8 0 0 1-.188.186c-.38.366-.664.64.015 1.088.327.216.589.393.85.571.284.194.568.387.936.629q.14.092.27.187c.331.236.63.448.997.414.214-.02.435-.22.547-.82.265-1.417.786-4.486.906-5.751a1.4 1.4 0 0 0-.013-.315.34.34 0 0 0-.114-.217.53.53 0 0 0-.31-.093c-.3.005-.763.166-2.984 1.09"/>
+            </svg>
+            <a href="https://www.telegram.com">Telegram</a>
+        </div>
+
+        <div class="footer-social">
+            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" class="bi bi-instagram" viewBox="0 0 16 16">
+            <path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334"/>
+            </svg>
+            <a href="https://www.instagram.com">Instagram</a>
+        </div>
+        </div>
+    </div>
+
+    <div id="footer-bottom">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html">About</a></li>
+            <li><a href="#product-category-container">Categories</a></li>
+            <li><a href="#footer">Contact</a></li>
+        </ul>
+        <p>© 2025 Voltify. All rights reserved.</p>
+    </div> 
+</footer>
+
+</html>
